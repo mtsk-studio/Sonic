@@ -18,8 +18,8 @@ import { TermsOfServiceDialog } from './TermsOfServiceDialog'
 import { Dialog, DialogContent, DialogTitle } from './ui/dialog'
 import type { UpdateDownloadProgress } from '../../../shared/types'
 
-const UPDATE_REPOSITORY = 'S0L0-R00T-DEV/Sonic'
-const REPOSITORY_URL = 'https://github.com/S0L0-R00T-DEV/Sonic'
+const UPDATE_REPOSITORY = 'mtsk-studio/Sonic'
+const REPOSITORY_URL = 'https://github.com/mtsk-studio/Sonic'
 
 type UpdateResult = Awaited<ReturnType<typeof window.sonic.checkForUpdate>>
 
@@ -195,7 +195,7 @@ export function AboutDialog({
           </a>
 
           <a
-            href="https://github.com/S0L0-R00T-DEV"
+            href="https://github.com/mtsk-studio"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-1 self-start text-xs text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"

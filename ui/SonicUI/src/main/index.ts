@@ -81,7 +81,7 @@ function showMainWindow(): void {
 }
 
 const UPDATE_CHECK_INTERVAL_MS = 6 * 60 * 60 * 1000
-const DEFAULT_UPDATE_REPOSITORY = 'S0L0-R00T-DEV/Sonic'
+const DEFAULT_UPDATE_REPOSITORY = 'mtsk-studio/Sonic'
 let lastNotifiedUpdateVersion: string | null = null
 
 async function checkForUpdatesInBackground(): Promise<void> {

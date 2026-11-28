@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/S0L0-R00T-DEV/Sonic/releases/latest">Download Sonic</a> ·
+  <a href="https://github.com/mtsk-studio/Sonic/releases/latest">Download Sonic</a> ·
   <a href="#features">Features</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#build-from-source">Build from source</a> ·
@@ -17,10 +17,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/S0L0-R00T-DEV/Sonic/releases/latest"><img src="https://img.shields.io/github/v/release/S0L0-R00T-DEV/Sonic?label=latest%20release" alt="Latest release"></a>
-  <a href="https://github.com/S0L0-R00T-DEV/Sonic/releases"><img src="https://img.shields.io/github/downloads/S0L0-R00T-DEV/Sonic/total" alt="GitHub downloads"></a>
-  <a href="https://github.com/S0L0-R00T-DEV/Sonic/actions/workflows/release.yml"><img src="https://github.com/S0L0-R00T-DEV/Sonic/actions/workflows/release.yml/badge.svg" alt="Release workflow"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/S0L0-R00T-DEV/Sonic" alt="MIT license"></a>
+  <a href="https://github.com/mtsk-studio/Sonic/releases/latest"><img src="https://img.shields.io/github/v/release/mtsk-studio/Sonic?label=latest%20release" alt="Latest release"></a>
+  <a href="https://github.com/mtsk-studio/Sonic/releases"><img src="https://img.shields.io/github/downloads/mtsk-studio/Sonic/total" alt="GitHub downloads"></a>
+  <a href="https://github.com/mtsk-studio/Sonic/actions/workflows/release.yml"><img src="https://github.com/mtsk-studio/Sonic/actions/workflows/release.yml/badge.svg" alt="Release workflow"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/mtsk-studio/Sonic" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20%7C%20x64-blue" alt="Windows 10 and 11, x64">
 </p>
 
@@ -35,12 +35,12 @@ The official **Sonic 1.0.0** release includes a signed Windows installer and a s
 ## Download Sonic
 
 <p align="center">
-  <a href="https://github.com/S0L0-R00T-DEV/Sonic/releases/latest"><strong>Get Sonic 1.0.0 for Windows →</strong></a>
+  <a href="https://github.com/mtsk-studio/Sonic/releases/latest"><strong>Get Sonic 1.0.0 for Windows →</strong></a>
 </p>
 
 - **Platform:** Windows 10/11, x64
-- **Installer:** [Sonic-Setup-x64.exe](https://github.com/S0L0-R00T-DEV/Sonic/releases/download/v1.0.0/Sonic-Setup-x64.exe)
-- **Release details and manifest:** [Sonic v1.0.0](https://github.com/S0L0-R00T-DEV/Sonic/releases/tag/v1.0.0)
+- **Installer:** See the [release page](https://github.com/mtsk-studio/Sonic/releases/tag/v1.0.0) for availability. Signed installer publication requires the original signing credentials.
+- **Release details and manifest:** [Sonic v1.0.0](https://github.com/mtsk-studio/Sonic/releases/tag/v1.0.0)
 
 Download the installer from the official release page and run it yourself. Sonic's in-app updater downloads and verifies an update installer to your Windows **Downloads** folder; it does not launch the installer automatically. When the downloaded installer is present, the update action takes you to the Downloads folder so you can choose when to run it.
 
@@ -79,7 +79,7 @@ Download the installer from the official release page and run it yourself. Sonic
 
 ## Installation
 
-1. Open the [latest GitHub release](https://github.com/S0L0-R00T-DEV/Sonic/releases/latest).
+1. Open the [latest GitHub release](https://github.com/mtsk-studio/Sonic/releases/latest).
 2. Download **Sonic-Setup-x64.exe**.
 3. Run the installer and follow the prompts.
 4. On first launch, review and accept the Terms and Conditions.
@@ -101,7 +101,7 @@ Only download release files from the official Sonic repository.
 Run these commands in PowerShell from the repository root:
 
 ```powershell
-git clone https://github.com/S0L0-R00T-DEV/Sonic.git
+git clone https://github.com/mtsk-studio/Sonic.git
 Set-Location Sonic
 .\build.ps1
 ```
@@ -427,7 +427,7 @@ Sonic/
 
 ## Support and bug reports
 
-If you encounter a problem, [open an issue](https://github.com/S0L0-R00T-DEV/Sonic/issues) and include reproducible steps, relevant logs, your Windows version, and whether you installed a release build or ran from source. Do not post passwords, signing keys, access tokens, or other secrets.
+If you encounter a problem, [open an issue](https://github.com/mtsk-studio/Sonic/issues) and include reproducible steps, relevant logs, your Windows version, and whether you installed a release build or ran from source. Do not post passwords, signing keys, access tokens, or other secrets.
 
 ## License and third-party notices
 

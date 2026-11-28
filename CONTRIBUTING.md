@@ -14,7 +14,7 @@ Sonic is maintained by the repository owner. Contributions are welcome through i
 2. Create a focused branch in your fork.
 3. Make the smallest practical change and include or update tests where appropriate.
 4. Run the relevant checks described in the README.
-5. Open a pull request targeting `S0L0-R00T-DEV/Sonic:main` and explain the change, its rationale, and how it was tested.
+5. Open a pull request targeting `mtsk-studio/Sonic:main` and explain the change, its rationale, and how it was tested.
 6. Wait for review. The repository owner decides whether a change is merged.
 
 ## Releases and workflow files

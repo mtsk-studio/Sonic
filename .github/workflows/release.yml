@@ -18,6 +18,8 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.release_tag || github.ref_name }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -27,11 +29,12 @@ jobs:
         with:
           dotnet-version: "10.0.x"
       - name: Check release tag matches app version
-        if: github.event_name == 'push'
+        env:
+          TAG: ${{ inputs.release_tag || github.ref_name }}
         shell: pwsh
         run: |
           $version = node -p "require('./ui/SonicUI/package.json').version"
-          if ("v$version" -ne "$env:GITHUB_REF_NAME") { throw "Tag $env:GITHUB_REF_NAME does not match package version $version" }
+          if ("v$version" -ne $env:TAG) { throw "Tag $env:TAG does not match package version $version" }
       - name: Configure Windows signing
         shell: pwsh
         env:
