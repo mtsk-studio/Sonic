@@ -3187,7 +3187,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-## basic-ftp@6.2.3
+## basic-ftp@6.2.6
 
 - Declared license: MIT
 - Lockfile location: node_modules\basic-ftp
@@ -5192,7 +5192,7 @@ SOFTWARE.
 
 ```
 
-## fast-xml-builder@1.3.1
+## fast-xml-builder@1.3.2
 
 - Declared license: MIT
 - Lockfile location: node_modules\fast-xml-builder
@@ -5224,7 +5224,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## fast-xml-parser@5.11.2
+## fast-xml-parser@5.12.1
 
 - Declared license: MIT
 - Lockfile location: node_modules\fast-xml-parser
@@ -6390,7 +6390,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## is-unsafe@2.0.2
+## is-unsafe@2.0.3
 
 - Declared license: MIT
 - Lockfile location: node_modules\is-unsafe
@@ -11506,7 +11506,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## xml-naming@0.3.0
+## xml-naming@0.3.1
 
 - Declared license: MIT
 - Lockfile location: node_modules\xml-naming
