@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" width="128" alt="Sonic logo">
+  <img src="docs/branding/cover.png" width="100%" alt="Sonic — Windows download manager">
 </p>
 
 <h1 align="center">Sonic</h1>
@@ -28,9 +28,11 @@
 
 ## Overview
 
+[**Download for Windows**](https://github.com/mtsk-studio/Sonic/releases/latest) · [CLI reference](CLI_USAGE.md) · [Source layout](#source-layout) · [MTSK Studio](https://github.com/mtsk-studio)
+
 **Sonic Download Manager** is a Windows x64 desktop application built with Electron, React, and a .NET download backend. It brings download tracking, queue management, browser hand-off, and command-line control into one application.
 
-The official **Sonic 1.0.0** release includes a signed Windows installer and a signed update manifest.
+The official **Sonic 1.0.0** release provides a Windows installer and an update manifest.
 
 ## Download Sonic
 
@@ -39,7 +41,7 @@ The official **Sonic 1.0.0** release includes a signed Windows installer and a s
 </p>
 
 - **Platform:** Windows 10/11, x64
-- **Installer:** See the [release page](https://github.com/mtsk-studio/Sonic/releases/tag/v1.0.0) for availability. Signed installer publication requires the original signing credentials.
+- **Installer:** [Sonic-Setup-x64.exe](https://github.com/mtsk-studio/Sonic/releases/download/v1.0.0/Sonic-Setup-x64.exe) is listed on the release page. Future signed installer publication requires the original signing credentials.
 - **Release details and manifest:** [Sonic v1.0.0](https://github.com/mtsk-studio/Sonic/releases/tag/v1.0.0)
 
 Download the installer from the official release page and run it yourself. Sonic's in-app updater downloads and verifies an update installer to your Windows **Downloads** folder; it does not launch the installer automatically. When the downloaded installer is present, the update action takes you to the Downloads folder so you can choose when to run it.
@@ -118,7 +120,11 @@ npm run dev
 
 A development build is not the same as an official release. Publishing requires the configured signing certificate and successful release/security checks.
 
-## Complete repository structure
+## Source layout
+
+<details>
+<summary>Expand complete repository structure</summary>
+
 
 The tree below lists **every file tracked by Git on `main`** at the time this README was updated. Folder comments describe each directory's responsibility; individual files are listed so the source layout can be browsed without opening the repository first. Generated output, installed dependencies, and ignored local files are not included.
 
@@ -424,6 +430,8 @@ Sonic/
 ├── logo.png  # Main README logo supplied for Sonic branding
 └── README.md  # Project overview, features, setup, and complete source tree
 ```
+
+</details>
 
 ## Support and bug reports
 
