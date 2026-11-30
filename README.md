@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/branding/cover-v2.png" width="100%" alt="Sonic — Windows download manager">
+  <img src="docs/branding/cover-v3.png" width="100%" alt="Sonic — Windows download manager">
 </p>
 
 <h1 align="center">Sonic</h1>
