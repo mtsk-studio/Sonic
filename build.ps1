@@ -1,4 +1,4 @@
-﻿param(
+param(
   [switch]$Release,
   [switch]$SkipDependencyInstall,
   [string]$OutputDirectory = 'dist-sonic-release'
@@ -131,6 +131,10 @@ foreach ($browser in @('chromium','firefox')) {
 }
 $xpiPackage = Join-Path $releaseOutput 'win-unpacked\resources\browser-extensions\SDMFFE.xpi'
 if (-not (Test-Path $xpiPackage)) { throw "Packaged Firefox XPI is missing: $xpiPackage" }
+$signedXpi = Join-Path $PSScriptRoot 'ui\SonicUI\extension\signed\SDMFFE.xpi'
+if (-not (Test-Path -LiteralPath $signedXpi) -or (Get-FileHash -LiteralPath $xpiPackage -Algorithm SHA256).Hash -ne (Get-FileHash -LiteralPath $signedXpi -Algorithm SHA256).Hash) {
+  throw 'Packaged Firefox XPI does not match the tracked Mozilla-signed package.'
+}
 if ($Release) {
   $signature = Get-AuthenticodeSignature -LiteralPath $installer
   if ($signature.Status -ne 'Valid') {

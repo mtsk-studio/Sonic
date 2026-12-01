@@ -1,5 +1,5 @@
-import { cp, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises'
-import { spawnSync } from 'node:child_process'
+import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { createHash } from 'node:crypto'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { build } from 'vite'
@@ -42,7 +42,7 @@ const manifests = {
     background: { scripts: ['background.js'] },
     browser_specific_settings: {
       gecko: {
-        id: 'sonic-download-manager-4f8a9e2d-7b31-4c65-9a42-8c1f0d73b6e5@sonic.local',
+        id: 'extension@speedofreqsonic.local',
         strict_min_version: '121.0',
         data_collection_permissions: { required: ['none'] }
       }
@@ -80,28 +80,14 @@ for (const [browser, manifest] of Object.entries(manifests)) {
   }
 }
 
-// Keep a Firefox XPI available to the development app and packaged release.
-const xpiPath = join(out, 'SDMFFE.xpi')
-const zipPath = join(out, 'SDMFFE.zip')
-await rm(xpiPath, { force: true })
-await rm(zipPath, { force: true })
-const firefoxDir = join(out, 'firefox').replace(/'/g, "''")
-const destination = zipPath.replace(/'/g, "''")
-const archive = spawnSync(
-  process.platform === 'win32' ? 'powershell.exe' : 'pwsh',
-  [
-    '-NoProfile',
-    '-NonInteractive',
-    '-Command',
-    `$ErrorActionPreference = 'Stop'; Compress-Archive -Path '${firefoxDir}\\*' -DestinationPath '${destination}' -CompressionLevel Optimal`
-  ],
-  { encoding: 'utf8', windowsHide: true }
-)
-if (archive.error || archive.status !== 0) {
+// Firefox's installable package is the exact Mozilla-signed artifact, never a rebuilt ZIP.
+// Update this checksum only when replacing the package with a newly Mozilla-signed release.
+const signedXpi = join(root, 'signed', 'SDMFFE.xpi')
+const signedBytes = await readFile(signedXpi)
+const expectedSha256 = 'df2c892469d694ec6e11a29d883b9707a389534596c3f5f1c2e186ac72d8bd32'
+if (createHash('sha256').update(signedBytes).digest('hex') !== expectedSha256) {
   throw new Error(
-    `Failed to create SDMFFE.xpi: ${archive.error?.message ?? archive.stderr ?? `exit code ${archive.status}`}`
+    'Firefox XPI differs from the approved Mozilla-signed artifact. Refusing to package it.'
   )
 }
-await rename(zipPath, xpiPath)
-const xpiContents = await readFile(xpiPath)
-if (xpiContents.length === 0) throw new Error('Generated SDMFFE.xpi is empty.')
+await writeFile(join(out, 'SDMFFE.xpi'), signedBytes)
