@@ -76,7 +76,8 @@
         },
         "app-builder-lib": {
             "minimatch": "11.0.9"
-        }
+        },
+        "cross-spawn": "7.1.0"
     },
     "allowScripts": {
         "electron@39.8.10": true,
