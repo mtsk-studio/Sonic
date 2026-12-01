@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/mtsk-studio/Sonic/releases/latest"><img src="https://img.shields.io/github/v/release/mtsk-studio/Sonic?label=latest%20release" alt="Latest release"></a>
-  <a href="https://github.com/mtsk-studio/Sonic/releases"><img src="https://img.shields.io/github/downloads/mtsk-studio/Sonic/total" alt="GitHub downloads"></a>
+  <a href="https://github.com/mtsk-studio/Sonic/releases"><img src="https://img.shields.io/github/downloads/mtsk-studio/Sonic/Sonic-Setup-x64.exe?label=installer%20downloads&displayAssetName=false" alt="Total installer downloads"></a>
   <a href="https://github.com/mtsk-studio/Sonic/actions/workflows/release.yml"><img src="https://github.com/mtsk-studio/Sonic/actions/workflows/release.yml/badge.svg" alt="Release workflow"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/mtsk-studio/Sonic" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20%7C%20x64-blue" alt="Windows 10 and 11, x64">
